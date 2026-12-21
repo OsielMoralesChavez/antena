@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto · Wolf</title>
+<meta name="claude:search" content="Formulario de contacto de Wolf para pedir información de cursos de IA o un programa para empresas, con datos de contacto.">
+<link rel="icon" href="../assets/img/logo.png">
+<link rel="stylesheet" href="../assets/css/aos.css">
+<link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body data-page="contacto" data-pages="">
+
+<header>
+<div class="wrap nav">
+<a class="brand" href="../index.html" aria-label="Wolf, inicio">
+<span class="badge"><img src="../assets/img/logo.png" alt=""></span>
+<span class="word">WOLF<i></i></span>
+</a>
+<span class="tag">Academia de IA<br>a distancia</span>
+<nav class="links" aria-label="Principal"><a href="cursos.html" data-page="cursos">Cursos</a><a href="metodologia.html" data-page="metodologia">Metodología</a><a href="empresas.html" data-page="empresas">Empresas</a><a href="contacto.html" data-page="contacto">Contacto</a></nav>
+<a class="btn p" href="contacto.html">Inscribirme <svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M5 13L13 5M6 5h7v7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</div>
+</header>
+
+<section class="phero">
+<div class="wrap">
+<div>
+<p class="crumbs" data-aos="fade-down"><a href="../index.html">Inicio</a> / Contacto</p>
+<p class="lbl" data-aos="fade-down">Contacto</p>
+<h1 data-aos="fade-up" data-aos-delay="100">Hablemos</h1>
+</div>
+<div data-aos="fade-left" data-aos-delay="200"><p class="lead">Cuéntanos qué quieres aprender o qué necesita tu equipo y te ayudamos a elegir la ruta.</p></div>
+</div>
+</section>
+<section>
+<div class="wrap sec contact" style="padding-top:72px">
+<form id="form" novalidate data-aos="fade-up">
+<label>Nombre<input id="nombre" name="nombre" autocomplete="name" required></label>
+<label>Correo electrónico<input id="correo" name="correo" type="email" autocomplete="email" required></label>
+<label>Me interesa<select id="interes" name="interes"><option value="general">Información general</option><option value="empresa">Programa para empresa</option></select></label>
+<label>Empresa (opcional)<input id="empresa" name="empresa" autocomplete="organization"></label>
+<label class="full">Mensaje<textarea id="mensaje" name="mensaje"></textarea></label>
+<div class="full"><button class="btn p" type="submit">Enviar solicitud <svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M5 13L13 5M6 5h7v7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+<p class="okmsg" id="ok" role="status" hidden></p>
+</form>
+<aside class="box" data-aos="fade-left">
+<p class="lbl">Datos de contacto</p>
+<dl>
+<dt>Correo</dt><dd>[correo de Wolf]</dd>
+<dt>WhatsApp</dt><dd>[número]</dd>
+<dt>Horario</dt><dd>[días y horas]</dd>
+</dl>
+<p class="note" style="margin:0">Sustituye estos datos por los reales.</p>
+</aside>
+</div>
+</section>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+
+<footer>
+<div class="wrap">
+<a class="brand" href="../index.html" aria-label="Wolf, inicio"><span class="badge" style="width:36px;height:36px"><img src="../assets/img/logo.png" alt="" style="width:28px;height:28px"></span><span class="word" style="font-size:32px">WOLF<i></i></span></a>
+<span>© 2026 Wolf. Aprendizaje a distancia en IA.</span>
+<nav aria-label="Pie de página"><a href="cursos.html" data-page="cursos">Cursos</a><a href="metodologia.html" data-page="metodologia">Metodología</a><a href="empresas.html" data-page="empresas">Empresas</a><a href="contacto.html" data-page="contacto">Contacto</a></nav>
+</div>
+</footer>
+
+<script src="../assets/js/aos.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

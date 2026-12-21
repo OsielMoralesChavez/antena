@@ -1,61 +1,150 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link rel="stylesheet" href="/CSS/style.css">
-  </head>
-  <body>
-    <header>
-      <nav class="navbar navbar-expand-lg bg-body-tertiary">
-  <div class="container">
-    <a class="navbar-brand" href="#">Navbar</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Link</a>
-        </li>
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Dropdown
-          </a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Action</a></li>
-            <li><a class="dropdown-item" href="#">Another action</a></li>
-            <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="#">Something else here</a></li>
-          </ul>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
-        </li>
-      </ul>
-      <form class="d-flex" role="search">
-        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-        <button class="btn btn-outline-success" type="submit">Search</button>
-      </form>
-    </div>
-  </div>
-      </nav>
-    </header>
-    <section class="container mt-4">
-        <div class="row align-items-center">
-          <div class="col-lg-6 col-md-6 col-sm-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam voluptas nemo est quo sapiente? Maxime facilis ratione at veritatis possimus quisquam asperiores explicabo velit quod nobis, deleniti, illum magnam delectus.</div>
-          <div class="col-lg-6 col-md-6 col-sm-3">
-            <img src="/IMG/gato.webp" alt="gato" class="gato">
-          </div>
-        </div>
-    </section>
-    
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wolf · Cursos de IA</title>
+<meta name="claude:search" content="Sitio web de Wolf, academia en línea de cursos de inteligencia artificial. Portada con metodología, cursos destacados, proceso y llamada a inscribirse. Estética oscura y tecnológica con acento cian y animaciones al hacer scroll (AOS).">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="stylesheet" href="assets/css/aos.css">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="inicio" data-pages="pages/">
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-  </body>
+<header>
+<div class="wrap nav">
+<a class="brand" href="index.html" aria-label="Wolf, inicio">
+<span class="badge"><img src="assets/img/logo.png" alt=""></span>
+<span class="word">WOLF<i></i></span>
+</a>
+<span class="tag">Academia de IA<br>a distancia</span>
+<nav class="links" aria-label="Principal"><a href="pages/cursos.html" data-page="cursos">Cursos</a><a href="pages/metodologia.html" data-page="metodologia">Metodología</a><a href="pages/empresas.html" data-page="empresas">Empresas</a><a href="pages/contacto.html" data-page="contacto">Contacto</a></nav>
+<a class="btn p" href="pages/contacto.html">Inscribirme <svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M5 13L13 5M6 5h7v7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+<div class="wrap">
+<div>
+<p class="lbl" data-aos="fade-down">Formación en IA · 100 % en línea</p>
+<h1 data-aos="fade-up" data-aos-delay="100">Aprende IA<br>con la<br><span>manada.</span></h1>
+<p class="lead" data-aos="fade-up" data-aos-delay="200">Cursos prácticos de inteligencia artificial con clases en vivo, proyectos reales y mentoría. Desde donde estés, a tu ritmo.</p>
+<div class="cta" data-aos="fade-up" data-aos-delay="300">
+<a class="btn p" href="pages/cursos.html">Explorar cursos <svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M5 13L13 5M6 5h7v7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a class="btn o" href="pages/metodologia.html">Cómo aprendemos</a>
+</div>
+<div class="counter" data-aos="fade" data-aos-delay="450"><span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="3" fill="#2FE0FF"/></svg></span><span>01</span><span class="bar"></span><b>Aprende · Construye · Lidera</b></div>
+</div>
+
+<div class="art" data-aos="zoom-in" data-aos-duration="1100">
+<svg class="net" viewBox="0 0 400 400" aria-hidden="true">
+<g stroke="#2A303B" stroke-width="1" fill="none">
+<circle cx="200" cy="200" r="190" stroke-dasharray="2 6"/>
+<circle cx="200" cy="200" r="150"/>
+<path d="M200 10L60 80L20 210L80 340L200 390L320 340L380 210L340 80Z"/>
+<path d="M60 80L200 50L340 80M20 210L50 120M380 210L350 120M80 340L30 280M320 340L370 280M200 390L140 365M200 390L260 365"/>
+<path d="M200 10L200 50M60 80L50 120M340 80L350 120M20 210L30 280M380 210L370 280M80 340L140 365M320 340L260 365"/>
+</g>
+<g fill="#2FE0FF">
+<circle cx="200" cy="10" r="4" class="pulse"/><circle cx="340" cy="80" r="3"/><circle cx="380" cy="210" r="4" class="pulse" style="animation-delay:.6s"/><circle cx="320" cy="340" r="3"/>
+<circle cx="200" cy="390" r="4" class="pulse" style="animation-delay:1.2s"/><circle cx="80" cy="340" r="3"/><circle cx="20" cy="210" r="4" class="pulse" style="animation-delay:1.8s"/><circle cx="60" cy="80" r="3"/>
+</g>
+<g fill="#6A4BFF"><circle cx="200" cy="50" r="3"/><circle cx="350" cy="120" r="3"/><circle cx="370" cy="280" r="3"/><circle cx="260" cy="365" r="3"/><circle cx="140" cy="365" r="3"/><circle cx="30" cy="280" r="3"/><circle cx="50" cy="120" r="3"/></g>
+</svg>
+<div class="core"><img src="assets/img/logo.png" alt="Isotipo de Wolf: cabeza de lobo poligonal"></div>
+</div>
+
+<aside class="side" data-aos="fade-left" data-aos-delay="300">
+<ul><li>IA generativa</li><li>Machine learning</li><li>Agentes</li><li>Visión artificial</li></ul>
+<div class="mini">
+<svg viewBox="0 0 200 70" aria-hidden="true"><g fill="none" stroke-width="1.2"><path d="M0 55 C30 55 40 20 70 30 S110 60 130 35 S170 5 200 15" stroke="#2FE0FF"/><path d="M0 62 C40 60 60 40 90 45 S150 55 200 38" stroke="#6A4BFF" opacity=".8"/></g></svg>
+<p class="lbl plain" style="font-size:11px">Clases en vivo<br>+ grabadas</p>
+</div>
+</aside>
+</div>
+</section>
+
+<section id="metodo">
+<div class="wrap sec method">
+<div class="txt" data-aos="fade-right">
+<p class="lbl">Metodología</p>
+<h2 class="h2">Más que<br>videos.<br>Práctica<br>real.</h2>
+<p class="muted">Cada módulo combina teoría breve, práctica guiada y un proyecto evaluado por un mentor. Aprendes haciendo, no viendo.</p>
+<a class="more" href="pages/metodologia.html">Conoce la metodología <svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M5 13L13 5M6 5h7v7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</div>
+
+<div class="stack" data-aos="zoom-in-up" data-aos-delay="150">
+<svg viewBox="0 0 300 340" role="img" aria-label="Tres capas apiladas: teoría, práctica guiada y proyecto">
+<defs><linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2FE0FF" stop-opacity=".22"/><stop offset="1" stop-color="#2FE0FF" stop-opacity="0"/></linearGradient></defs>
+<g stroke-width="1.4">
+<path d="M150 20L280 75L150 130L20 75Z" fill="url(#gl)" stroke="#8A93A3"/>
+<path d="M20 75V95L150 150L280 95V75" fill="none" stroke="#2A303B"/>
+<path d="M150 125L280 180L150 235L20 180Z" fill="#161A22" stroke="#2FE0FF"/>
+<path d="M20 180V200L150 255L280 200V180" fill="none" stroke="#2A303B"/>
+<g stroke="#2FE0FF" opacity=".7"><path d="M90 180L150 155L210 180L150 205Z" fill="none"/><path d="M150 155V205M90 180H210"/></g>
+<path d="M150 230L280 285L150 340L20 285Z" fill="#6A4BFF" fill-opacity=".25" stroke="#6A4BFF"/>
+<circle cx="150" cy="285" r="10" fill="#6A4BFF"/>
+</g>
+<g stroke="#2A303B" stroke-dasharray="3 4"><path d="M150 130V160M150 235V265"/></g>
+</svg>
+<div class="call">
+<div data-aos="fade-left" data-aos-delay="250"><b>Teoría breve</b><span>Conceptos clave en lecciones cortas</span></div>
+<div data-aos="fade-left" data-aos-delay="350"><b>Práctica guiada</b><span>Notebooks y laboratorios en vivo</span></div>
+<div data-aos="fade-left" data-aos-delay="450"><b>Proyecto real</b><span>Entrega revisada por un mentor</span></div>
+</div>
+</div>
+
+<aside class="panel" data-aos="fade-left" data-aos-delay="200">
+<div class="grid" aria-hidden="true"></div>
+<h3>Mentoría<br>en cada<br>paso.</h3>
+<p class="muted">Sesiones semanales de dudas y revisión de código con especialistas.</p>
+</aside>
+</div>
+</section>
+
+<section id="cursos">
+<div class="wrap sec">
+<div data-aos="fade-up">
+<p class="lbl">Catálogo de cursos</p>
+<h2 class="h2" style="margin-bottom:0">Elige tu ruta</h2>
+</div>
+<div class="courses" id="grid"></div>
+<p class="note">Cursos, duraciones y niveles de ejemplo. <a href="pages/cursos.html" style="color:var(--ion)">Ver el catálogo completo</a></p>
+</div>
+</section>
+
+<section id="proceso">
+<div class="wrap sec proc">
+<div data-aos="fade-right">
+<p class="lbl">Nuestro proceso</p>
+<h2 class="h2">De la idea<br>al modelo<br>en producción.</h2>
+</div>
+<div class="steps" id="steps"></div>
+</div>
+</section>
+
+<section class="final" id="unete">
+<svg class="dots" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="#2FE0FF"><circle cx="420" cy="150" r="1.6"/><circle cx="470" cy="170" r="1.2"/><circle cx="560" cy="140" r="2"/><circle cx="610" cy="160" r="1.3"/><circle cx="700" cy="150" r="1.8"/><circle cx="760" cy="175" r="1.2"/><circle cx="520" cy="185" r="1.4"/><circle cx="650" cy="190" r="1.6"/></g></svg>
+<div class="hz" aria-hidden="true"></div>
+<div class="wrap">
+<p class="lbl" data-aos="fade-up" style="position:relative">Para personas y equipos</p>
+<h2 data-aos="fade-up" data-aos-delay="100">Tu próxima habilidad empieza esta noche.</h2>
+<p data-aos="fade-up" data-aos-delay="200">Inscríbete a un curso o pide un <a href="pages/empresas.html" style="color:var(--ion)">programa a la medida para tu empresa</a>.</p>
+<a class="btn p" href="pages/contacto.html" data-aos="zoom-in" data-aos-delay="300">Unirme a la manada <svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M5 13L13 5M6 5h7v7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<a class="brand" href="index.html" aria-label="Wolf, inicio"><span class="badge" style="width:36px;height:36px"><img src="assets/img/logo.png" alt="" style="width:28px;height:28px"></span><span class="word" style="font-size:32px">WOLF<i></i></span></a>
+<span>© 2026 Wolf. Aprendizaje a distancia en IA.</span>
+<nav aria-label="Pie de página"><a href="pages/cursos.html" data-page="cursos">Cursos</a><a href="pages/metodologia.html" data-page="metodologia">Metodología</a><a href="pages/empresas.html" data-page="empresas">Empresas</a><a href="pages/contacto.html" data-page="contacto">Contacto</a></nav>
+</div>
+</footer>
+
+<script src="assets/js/aos.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
 </html>
